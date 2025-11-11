@@ -1,0 +1,71 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - BCDA Paramedical</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Admissions</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="courses.html">Courses Offered</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="student-life.html">Student Life</a></li>
+            <li><a href="news.html">News & Events</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Admission Process</h2>
+        <p>To apply for admission, please follow these steps:</p>
+        <ol>
+            <li>Fill out the online application form below.</li>
+            <li>Submit required documents.</li>
+            <li>Attend the entrance exam (if applicable).</li>
+        </ol>
+        
+        <h2>Application Form</h2>
+        <form id="application-form">
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="full-name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="date-of-birth">Date of Birth:</label>
+            <input type="date" id="date-of-birth" name="date-of-birth" required>
+
+            <label for="course">Select Course:</label>
+            <select id="course" name="course" required>
+                <option value="">--Please choose an option--</option>
+                <option value="diploma-medical-laboratory">Diploma in Medical Laboratory Technology</option>
+                <option value="diploma-radiology">Diploma in Radiology</option>
+                <option value="diploma-nursing">Diploma in Nursing</option>
+                <option value="certificate-emergency-services">Certificate in Emergency Medical Services</option>
+                <option value="bsc-paramedical-sciences">B.Sc. in Paramedical Sciences</option>
+            </select>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="4" required></textarea>
+
+            <label for="documents">Upload Documents:</label>
+            <input type="file" id="documents" name="documents" accept=".pdf,.jpg,.jpeg,.png" required>
+
+            <button type="submit">Submit Application</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2023 BCDA Paramedical. All rights reserved.</p>
+    </footer>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
